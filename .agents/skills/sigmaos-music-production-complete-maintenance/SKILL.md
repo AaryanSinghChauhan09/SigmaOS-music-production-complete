@@ -1,6 +1,6 @@
 ---
 name: sigmaos-music-production-complete-maintenance
-description: Maintain SigmaOS-music-production-complete (sigmaos): Music production suite manager.
+description: "Maintain SigmaOS-music-production-complete (sigmaos): Music production suite manager."
 ---
 
 # SigmaOS-music-production-complete Maintenance & Parity Skill
