@@ -4,7 +4,7 @@ Music production suite manager.
 
 ## Overview
 
-`SigmaOS-music-production-complete` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-music-production-complete` — Music production suite manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
