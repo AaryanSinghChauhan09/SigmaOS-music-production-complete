@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  music_suite
+- Provides:  `music_suite`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
